@@ -1,5 +1,7 @@
 # epcis-dscsa-validator
 
+[![ci](https://github.com/andrew-myers-collab/epcis-dscsa-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/epcis-dscsa-validator/actions/workflows/ci.yml)
+
 ## Problem
 
 Serialized drug shipments are traced with GS1 EPCIS event files. A file can be well-formed and still be wrong:
